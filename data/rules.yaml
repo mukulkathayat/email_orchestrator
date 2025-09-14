@@ -1,0 +1,29 @@
+rules:
+  out_of_office:
+    - label:needs_review
+    - snooze:3d
+
+  redirect_contact:
+    - label:redirect
+    - assign:owner
+    - propose_draft:confirm_redirect
+
+  new_information:
+    - label:needs_review
+    - propose_draft:send_pricing_and_questions
+
+  add_teammate:
+    - label:needs_review
+
+  follow_up_needed:
+    - label:needs_review
+    - propose_draft:confirm_billing_prefs
+
+  confirmation:
+    - label:confirmed
+    - propose_draft:send_agreement_and_form
+
+  pause_reminders:
+    - label:needs_review
+    - snooze:2d
+    - propose_draft:confirm_pause

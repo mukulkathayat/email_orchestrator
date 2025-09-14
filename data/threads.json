@@ -1,0 +1,358 @@
+[
+  {
+    "thread_id": "T-1001",
+    "participants": [
+      "manager@grandhotel.com",
+      "sales@company.com"
+    ],
+    "labels": [
+      "campaign:Q3-hotels",
+      "needs-review"
+    ],
+    "meta": {
+      "hotel": "Grand Hotel"
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "2025-09-10T09:02:00Z",
+        "from": "sales@company.com",
+        "text": "Subject: Special group rates\nHi team,\nWe'd love to partner with Grand Hotel for Q4 groups...\n"
+      },
+      {
+        "id": "m2",
+        "ts": "2025-09-11T11:34:00Z",
+        "from": "manager@grandhotel.com",
+        "text": "Thanks. Can we discuss the price? Do you offer any discount for 50+ rooms?"
+      },
+      {
+        "id": "draft-3",
+        "ts": "2025-09-13T19:37:06Z",
+        "from": "you@company.com",
+        "text": "[DRAFT NOT SENT]\n\nHi Manager,\n\nThanks for raising this. Regarding pricing, here’s how we can work with you:\n• Flexible options on volume and dates\n• Transparent pricing with clear inclusions\nIf helpful, we can set up a quick call to walk through specifics for Grand Hotel.\n\n— Sales Team\n"
+      },
+      {
+        "id": "draft-4",
+        "ts": "2025-09-14T16:04:21Z",
+        "from": "you@company.com",
+        "text": "[DRAFT NOT SENT]\n\nThanks for your email. Could you share a bit more context so we can help faster?"
+      },
+      {
+        "id": "draft-5",
+        "ts": "2025-09-14T16:04:38Z",
+        "from": "you@company.com",
+        "text": "[DRAFT NOT SENT]\n\nhello"
+      },
+      {
+        "id": "draft-6",
+        "ts": "2025-09-14T16:35:41Z",
+        "from": "you@company.com",
+        "text": "[DRAFT NOT SENT]\n\nThanks for your email. Could you share a bit more context so we can help faster?xxx"
+      },
+      {
+        "id": "m7",
+        "ts": "2025-09-14T18:11:22Z",
+        "from": "guest@example.com",
+        "text": "Subject: Corporate stay plan (Oct–Dec)\nHi team, can you share updated prices including breakfast and late checkout? Add Raj for paperwork."
+      },
+      {
+        "id": "m8",
+        "ts": "2025-09-14T18:12:51Z",
+        "from": "guest@example.com",
+        "text": "Subject: Corporate stay plan (Oct–Dec)\nHi team, can you share updated prices including breakfast and late checkout? Add Raj for paperwork."
+      }
+    ],
+    "state": {
+      "pending_tasks": [],
+      "last_behavior": "unknown",
+      "last_confidence": 0.3,
+      "last_decision": "accept"
+    }
+  },
+  {
+    "thread_id": "T-1002",
+    "participants": [
+      "reception@cozyinn.com",
+      "sales@company.com"
+    ],
+    "labels": [
+      "campaign:Q3-hotels"
+    ],
+    "meta": {
+      "hotel": "Cozy Inn"
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "2025-09-09T08:00:00Z",
+        "from": "sales@company.com",
+        "text": "Hello Cozy Inn team—following up on group rates for October."
+      },
+      {
+        "id": "m2",
+        "ts": "2025-09-09T15:20:00Z",
+        "from": "reception@cozyinn.com",
+        "text": "Please unsubscribe me from this list. Thanks."
+      }
+    ],
+    "state": {}
+  },
+  {
+    "thread_id": "T-1003",
+    "participants": [
+      "bookings@seaviewresort.com",
+      "sales@company.com"
+    ],
+    "labels": [
+      "campaign:Q3-hotels"
+    ],
+    "meta": {
+      "hotel": "SeaView Resort"
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "2025-09-08T10:10:00Z",
+        "from": "sales@company.com",
+        "text": "Checking availability for corporate retreats in November."
+      },
+      {
+        "id": "m2",
+        "ts": "2025-09-08T12:00:00Z",
+        "from": "bookings@seaviewresort.com",
+        "text": "Out of Office: I am on vacation until Monday."
+      }
+    ],
+    "state": {}
+  },
+  {
+    "thread_id": "T-1004",
+    "participants": [
+      "guest@example.com",
+      "sales@company.com"
+    ],
+    "labels": [
+      "add-teammate",
+      "amenities",
+      "campaign:demo",
+      "corporate-stay",
+      "pricing-request"
+    ],
+    "meta": {
+      "hotel": "Unknown"
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "2025-09-14T15:56:35Z",
+        "from": "guest@example.com",
+        "text": "Subject: Corporate stay plan (Oct–Dec)\nHi team, can you share updated prices including breakfast and late checkout? Add Raj for paperwork."
+      },
+      {
+        "id": "draft-2",
+        "ts": "2025-09-14T18:30:51Z",
+        "from": "you@company.com",
+        "text": "[DRAFT NOT SENT]\n\nThank you for your inquiry regarding our corporate stay plan for October to December. We'll send you the updated pricing details including breakfast and late checkout shortly. We've also added Raj to the paperwork as requested. Please let us know if you have any other requirements."
+      }
+    ],
+    "state": {
+      "last_behavior": "price_negotiation",
+      "last_confidence": 0.98,
+      "last_decision": "accept"
+    }
+  },
+  {
+    "thread_id": "T-1005",
+    "participants": [
+      "guest@example.com",
+      "sales@company.com"
+    ],
+    "labels": [
+      "campaign:demo"
+    ],
+    "meta": {
+      "hotel": "Unknown"
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "2025-09-14T16:04:04Z",
+        "from": "guest@example.com",
+        "text": "Subject: Corporate stay plan (Oct–Dec)\nHi team, can you share updated prices including breakfast and late checkout? Add Raj for paperwork. And tell me the availability"
+      },
+      {
+        "id": "m2",
+        "ts": "2025-09-14T16:04:55Z",
+        "from": "guest@example.com",
+        "text": "Subject: Corporate stay plan (Oct–Dec)\nHi team, can you share updated prices including breakfast and late checkout? Add Raj for paperwork. And tell me the availability"
+      }
+    ]
+  },
+  {
+    "thread_id": "T-1006",
+    "participants": [
+      "guest@example.com",
+      "sales@company.com"
+    ],
+    "labels": [
+      "campaign:demo"
+    ],
+    "meta": {
+      "hotel": "Unknown"
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "2025-09-14T16:35:18Z",
+        "from": "guest@example.com",
+        "text": "Subject: Corporate stay plan (Oct–Dec)\nHi team, can you share updated prices including breakfast and late checkout? Add Raj for paperwork. sure"
+      }
+    ]
+  },
+  {
+    "thread_id": "T-1007",
+    "participants": [
+      "guest@example.com",
+      "sales@company.com"
+    ],
+    "labels": [
+      "campaign:demo"
+    ],
+    "meta": {
+      "hotel": "Unknown"
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "2025-09-14T17:11:05Z",
+        "from": "guest@example.com",
+        "text": "Subject: Corporate stay plan (Oct–Dec)\nHi team, can you share updated prices including breakfast and late checkout? Add Raj for paperwork, what about tomorrow"
+      },
+      {
+        "id": "m2",
+        "ts": "2025-09-14T17:26:00Z",
+        "from": "guest@example.com",
+        "text": "Subject: Corporate stay plan (Oct–Dec)\nHi team, can you share updated prices including breakfast and late checkout? Add Raj for paperwork.tell me about dates"
+      }
+    ]
+  },
+  {
+    "thread_id": "T-1008",
+    "participants": [
+      "guest2@example.com",
+      "sales@company.com"
+    ],
+    "labels": [
+      "campaign:demo"
+    ],
+    "meta": {
+      "hotel": "Unknown"
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "2025-09-14T18:32:01Z",
+        "from": "guest2@example.com",
+        "text": "Subject: Room reserved but not available\nI booked the room yesterday but when I arrived they said no room available, what is this\n"
+      }
+    ]
+  },
+  {
+    "thread_id": "T-1009",
+    "participants": [
+      "guest@example.com",
+      "sales@company.com"
+    ],
+    "labels": [
+      "campaign:demo",
+      "complaint",
+      "customer-service",
+      "reservation-issue"
+    ],
+    "meta": {
+      "hotel": "Unknown"
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "2025-09-14T18:39:15Z",
+        "from": "guest@example.com",
+        "text": "Subject: Complaint\nI reserved a room, but when I reached there they said no room available\n"
+      },
+      {
+        "id": "draft-2",
+        "ts": "2025-09-14T18:39:27Z",
+        "from": "you@company.com",
+        "text": "[DRAFT NOT SENT]\n\nThank you for reaching out and letting us know about your experience. I apologize for the inconvenience you faced with your reservation. We take this matter seriously and will investigate what happened. Could you please provide your reservation details so we can assist you further?"
+      }
+    ],
+    "state": {
+      "last_behavior": "escalation",
+      "last_confidence": 0.98,
+      "last_decision": "accept"
+    }
+  },
+  {
+    "thread_id": "T-1010",
+    "participants": [
+      "guest@example.com",
+      "sales@company.com"
+    ],
+    "labels": [
+      "campaign:demo"
+    ],
+    "meta": {
+      "hotel": "Unknown"
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "2025-09-14T18:47:27Z",
+        "from": "guest@example.com",
+        "text": "Subject: Corporate stay plan (Oct–Dec)\nHi team, can you share updated prices including breakfast and late checkout? Add Raj for paperwork. tell about availability"
+      }
+    ]
+  },
+  {
+    "thread_id": "T-1011",
+    "participants": [
+      "guest@example.com",
+      "sales@company.com"
+    ],
+    "labels": [
+      "campaign:demo"
+    ],
+    "meta": {
+      "hotel": "Unknown"
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "2025-09-14T18:52:25Z",
+        "from": "guest@example.com",
+        "text": "Subject: Complaint about reservation\nI booked room but didn't get"
+      }
+    ]
+  },
+  {
+    "thread_id": "T-1012",
+    "participants": [
+      "guest@example.com",
+      "sales@company.com"
+    ],
+    "labels": [
+      "campaign:demo"
+    ],
+    "meta": {
+      "hotel": "Unknown"
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "2025-09-14T18:56:15Z",
+        "from": "guest@example.com",
+        "text": "Subject: compliment\nRoom was nice"
+      }
+    ]
+  }
+]

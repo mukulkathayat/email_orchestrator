@@ -1,0 +1,28 @@
+templates:
+  confirm_redirect: |
+    Hi {{contact_name}},
+    Noted—moving this thread to {{hotel_name}} sales. We’ll follow up with the sales alias you shared.
+    — {{sender_name}}
+
+  send_pricing_and_questions: |
+    Hi {{contact_name}},
+    Sharing the updated price list (incl. breakfast + late checkout) and a one-pager.
+    Quick checks: preferred start date and any blackout dates?
+    — {{sender_name}}
+
+  confirm_billing_prefs: |
+    Hi {{contact_name}},
+    Billing contact is Priya (billing@yourcompany.com). We can do monthly summaries—works?
+    We’ll send a simple agreement + contact form next.
+    — {{sender_name}}
+
+  send_agreement_and_form: |
+    Hi {{contact_name}},
+    Attaching the agreement + short contact form. Once signed, we’ll activate corporate rates immediately.
+    Targeting Friday works on our side too.
+    — {{sender_name}}
+
+  confirm_pause: |
+    Hi {{contact_name}},
+    Acknowledged—pausing reminders until your manager signs. We’ll check back in two days unless you reply sooner.
+    — {{sender_name}}
